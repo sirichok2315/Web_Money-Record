@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บันทึกรายรับรายจ่าย</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/budgetform.js" defer></script>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>บันทึกรายรับรายจ่าย</h1>
+
+        <div class="card">
+            <form id="budgetform">
+                <div class="form-group">
+                    <label for="item">รายการ</label>
+                    <input type="text" id="item" name="item" class="form-control" required placeholder="กรุณากรอกรายการ">
+                </div>
+
+                <div class="form-group">
+                    <label for="amout">จำนวนเงิน</label>
+                    <input type="number" id="amout" name="amout" class="form-control" required step="1" placeholder="กรุณากรอกจำนวน">
+                </div>
+
+                <div class="form-group">
+                    <label for="date">วันที่</label>
+                    <input type="date" id="date" name="date" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">เวลา</label>
+                    <input type="time" id="time" name="time" class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label>ประเภท:</label>
+                    <div class="radio-group">
+                        <label for="type1"><input type="radio" name="type" id="type1" checked> รายรับ</label>
+                        <label for="type2"><input type="radio" name="type" id="type2"> รายจ่าย</label>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <input type="submit" value="ตกลง">
+                    <input type="reset" value="ยกเลิก">
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>ส่วนที่ใช้แสดงรายรับทั้งหมด</h2>
+            <ul id="listIncome"></ul>
+            <p id="totalIncome" class="total-text">ยอดรวมรายรับ 0 บาท</p>
+        </div>
+
+        <div class="card">
+            <h2>ส่วนที่ใช้แสดงรายจ่ายทั้งหมด</h2>
+            <ul id="expenseList"></ul>
+            <p id="totalExpense" class="total-text">ยอดรวมรายจ่าย 0 บาท</p>
+        </div>
+
+        <div class="card">
+            <h2>ส่วนที่ใช้แสดงยอดคงเหลือทั้งหมด</h2>
+            <ul id="total"></ul>
+            <p id="summary" class="net-summary">ยอดรวมคงเหลือ 0 บาท</p>
+            <button id="clearAllBtn" class="btn-clear-all" type="button">ลบข้อมูลทั้งหมด</button>
+        </div>
+    </div>
+</body>
+
+</html>
